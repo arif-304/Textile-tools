@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Textile Tools · by Arif</title>
+<meta name="description" content="Free, simple tools for textile engineers: yarn count converter, and more on the way. Built by Arif.">
+<link rel="canonical" href="https://arif-304.github.io/Textile-tools/">
+<meta property="og:title" content="Textile Tools · by Arif">
+<meta property="og:description" content="Free, simple tools for textile engineers. Built by Arif.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://arif-304.github.io/Textile-tools/">
+<meta property="og:image" content="https://arif-304.github.io/Textile-tools/yarn-count/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://arif-304.github.io/Textile-tools/yarn-count/assets/og-image.jpg">
+<link rel="icon" type="image/svg+xml" href="yarn-count/assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="yarn-count/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="yarn-count/assets/apple-touch-icon.png">
+<link rel="preload" href="yarn-count/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="yarn-count/fonts.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("yc-theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark")}catch(e){document.documentElement.dataset.theme="dark"}</script>
+<style>
+html[data-theme=dark]{--bg:#0A0D12;--card:#131923;--ink:#F3F0EA;--mut:#A9B2C0;--line:rgba(255,255,255,.1);--acc:#FFB547;--on:#1B1004;--glow:rgba(255,181,71,.16)}
+html[data-theme=light]{--bg:#EEF0F6;--card:#FFFFFF;--ink:#1A2030;--mut:#566074;--line:rgba(26,32,48,.12);--acc:#C8650A;--on:#FFFFFF;--glow:rgba(200,101,10,.12)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font:400 16px/1.6 "DM Sans","Segoe UI",system-ui,sans-serif;padding:max(28px,env(safe-area-inset-top)) 16px 40px}
+main{max-width:680px;margin:0 auto}
+h1{font:700 clamp(30px,8vw,44px)/1.1 Manrope,"DM Sans",sans-serif;letter-spacing:-.02em;margin:18px 0 10px}
+h1 i{font-style:normal;color:var(--acc)}
+.lede{color:var(--mut);margin:0 0 30px;max-width:520px}
+.grid{display:grid;gap:16px}
+.tool{display:flex;gap:16px;align-items:center;padding:22px;border-radius:24px;background:var(--card);border:1px solid var(--line);color:inherit;text-decoration:none;transition:transform .2s,border-color .2s,box-shadow .2s}
+a.tool:hover{transform:translateY(-3px);border-color:var(--acc);box-shadow:0 18px 34px -18px var(--acc)}
+.ic{flex:none;width:54px;height:54px;border-radius:16px;background:var(--glow);display:grid;place-items:center;color:var(--acc)}
+.tool h2{font:700 13px Manrope,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin:0 0 4px}
+.tool p{margin:0;color:var(--mut);font-size:15px}
+.go{margin-left:auto;flex:none;font:700 14px "DM Sans",sans-serif;padding:10px 16px;border-radius:99px;background:var(--acc);color:var(--on)}
+.soon{opacity:.6}.soon .go{background:transparent;border:1px dashed var(--line);color:var(--mut)}
+footer{margin-top:34px;color:var(--mut);font-size:13px}
+html a:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+@media(max-width:480px){.tool{display:grid;grid-template-columns:54px 1fr;gap:12px 16px;align-items:start}.go{grid-column:1/-1;justify-self:start;margin-left:0}}
+</style>
+</head>
+<body>
+<main>
+<h1>Textile<i>.</i>tools</h1>
+<p class="lede">Free, simple tools for textile engineers, built by Arif. No sign-up needed.</p>
+<div class="grid">
+  <a class="tool" href="yarn-count/">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M5.5 7.5c4 1 9 1 13 0M3.5 12c5 1.5 12 1.5 17 0M5.5 16.5c4-1 9-1 13 0"/></svg></span>
+    <span><h2>Yarn.count</h2><p>Convert between 15 yarn count systems, with step-by-step working.</p></span>
+    <span class="go">Open</span>
+  </a>
+  <div class="tool soon" aria-disabled="true">
+    <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h2M14 11h2M8 15h2M14 15h2"/></svg></span>
+    <span><h2>GSM calculator</h2><p>Fabric weight and GSM, on the way.</p></span>
+    <span class="go">Coming soon</span>
+  </div>
+</div>
+<footer>© 2026 Arif · Released under the MIT License</footer>
+</main>
+</body>
+</html>
